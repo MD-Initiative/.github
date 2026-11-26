@@ -21,5 +21,3 @@ We welcome technical edits, peer-reviewed research additions, and security tooli
 > *All documentation, research, and tools published under MD-Initiative are strictly for educational, defensive, and academic research purposes.*
 
 ---
-
-🌐 **Website:** [masterdarknet.com](https://masterdarknet.com) *(migrating from GitHub Pages)*
